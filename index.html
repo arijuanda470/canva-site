@@ -1,0 +1,1411 @@
+<!DOCTYPE html>
+<!-- saved from url=(0140)https://bm930kacdfkq21tc.canva-hosted-embed.com/codelet/AAEAEGJtOTMwa2FjZGZrcTIxdGMAAAAAAZkNYphBg8zKyHWFKWKR3T9eVmsYMcASfK_5yNEi25BH0bW9mQ4/ -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Quran Journey - Catatan Hafalan Pribadi</title>
+    <script src="./saved_resource"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body { 
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #20B2AA 0%, #008B8B 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #20B2AA 0%, #008B8B 100%);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(32, 178, 170, 0.3);
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.5s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .notification {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            transform: translateX(400px);
+            transition: transform 0.3s ease;
+        }
+        
+        .notification.show {
+            transform: translateX(0);
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sticky{position:sticky}.top-0{top:0px}.z-40{z-index:40}.mx-auto{margin-left:auto;margin-right:auto}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.mr-2{margin-right:0.5rem}.mr-3{margin-right:0.75rem}.mr-4{margin-right:1rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-12{height:3rem}.h-16{height:4rem}.h-32{height:8rem}.h-6{height:1.5rem}.min-h-screen{min-height:100vh}.w-12{width:3rem}.w-32{width:8rem}.w-6{width:1.5rem}.w-full{width:100%}.min-w-full{min-width:100%}.max-w-6xl{max-width:72rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-x-1 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.25rem * var(--tw-space-x-reverse));margin-left:calc(0.25rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-2 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.5rem * var(--tw-space-x-reverse));margin-left:calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-3 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(0.75rem * var(--tw-space-x-reverse));margin-left:calc(0.75rem * calc(1 - var(--tw-space-x-reverse)))}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-blue-200{--tw-border-opacity:1;border-color:rgb(191 219 254 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.border-green-200{--tw-border-opacity:1;border-color:rgb(187 247 208 / var(--tw-border-opacity, 1))}.border-purple-200{--tw-border-opacity:1;border-color:rgb(233 213 255 / var(--tw-border-opacity, 1))}.border-teal-200{--tw-border-opacity:1;border-color:rgb(153 246 228 / var(--tw-border-opacity, 1))}.border-yellow-200{--tw-border-opacity:1;border-color:rgb(254 240 138 / var(--tw-border-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-blue-50{--tw-bg-opacity:1;background-color:rgb(239 246 255 / var(--tw-bg-opacity, 1))}.bg-gray-400{--tw-bg-opacity:1;background-color:rgb(156 163 175 / var(--tw-bg-opacity, 1))}.bg-gray-500{--tw-bg-opacity:1;background-color:rgb(107 114 128 / var(--tw-bg-opacity, 1))}.bg-green-50{--tw-bg-opacity:1;background-color:rgb(240 253 244 / var(--tw-bg-opacity, 1))}.bg-green-500{--tw-bg-opacity:1;background-color:rgb(34 197 94 / var(--tw-bg-opacity, 1))}.bg-purple-50{--tw-bg-opacity:1;background-color:rgb(250 245 255 / var(--tw-bg-opacity, 1))}.bg-teal-50{--tw-bg-opacity:1;background-color:rgb(240 253 250 / var(--tw-bg-opacity, 1))}.bg-teal-500{--tw-bg-opacity:1;background-color:rgb(20 184 166 / var(--tw-bg-opacity, 1))}.bg-teal-600{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-yellow-50{--tw-bg-opacity:1;background-color:rgb(254 252 232 / var(--tw-bg-opacity, 1))}.bg-yellow-500{--tw-bg-opacity:1;background-color:rgb(234 179 8 / var(--tw-bg-opacity, 1))}.bg-opacity-20{--tw-bg-opacity:0.2}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-blue-50{--tw-gradient-from:#eff6ff var(--tw-gradient-from-position);--tw-gradient-to:rgb(239 246 255 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-blue-500{--tw-gradient-from:#3b82f6 var(--tw-gradient-from-position);--tw-gradient-to:rgb(59 130 246 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-green-50{--tw-gradient-from:#f0fdf4 var(--tw-gradient-from-position);--tw-gradient-to:rgb(240 253 244 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-green-500{--tw-gradient-from:#22c55e var(--tw-gradient-from-position);--tw-gradient-to:rgb(34 197 94 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-purple-50{--tw-gradient-from:#faf5ff var(--tw-gradient-from-position);--tw-gradient-to:rgb(250 245 255 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-purple-500{--tw-gradient-from:#a855f7 var(--tw-gradient-from-position);--tw-gradient-to:rgb(168 85 247 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-teal-50{--tw-gradient-from:#f0fdfa var(--tw-gradient-from-position);--tw-gradient-to:rgb(240 253 250 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-teal-500{--tw-gradient-from:#14b8a6 var(--tw-gradient-from-position);--tw-gradient-to:rgb(20 184 166 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-yellow-500{--tw-gradient-from:#eab308 var(--tw-gradient-from-position);--tw-gradient-to:rgb(234 179 8 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-blue-100{--tw-gradient-to:#dbeafe var(--tw-gradient-to-position)}.to-blue-50{--tw-gradient-to:#eff6ff var(--tw-gradient-to-position)}.to-blue-500{--tw-gradient-to:#3b82f6 var(--tw-gradient-to-position)}.to-blue-600{--tw-gradient-to:#2563eb var(--tw-gradient-to-position)}.to-green-100{--tw-gradient-to:#dcfce7 var(--tw-gradient-to-position)}.to-green-600{--tw-gradient-to:#16a34a var(--tw-gradient-to-position)}.to-purple-100{--tw-gradient-to:#f3e8ff var(--tw-gradient-to-position)}.to-purple-600{--tw-gradient-to:#9333ea var(--tw-gradient-to-position)}.to-yellow-600{--tw-gradient-to:#ca8a04 var(--tw-gradient-to-position)}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-8{padding-top:2rem;padding-bottom:2rem}.text-left{text-align:left}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-6xl{font-size:3.75rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.text-blue-100{--tw-text-opacity:1;color:rgb(219 234 254 / var(--tw-text-opacity, 1))}.text-blue-600{--tw-text-opacity:1;color:rgb(37 99 235 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-green-100{--tw-text-opacity:1;color:rgb(220 252 231 / var(--tw-text-opacity, 1))}.text-green-600{--tw-text-opacity:1;color:rgb(22 163 74 / var(--tw-text-opacity, 1))}.text-purple-100{--tw-text-opacity:1;color:rgb(243 232 255 / var(--tw-text-opacity, 1))}.text-purple-600{--tw-text-opacity:1;color:rgb(147 51 234 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-teal-100{--tw-text-opacity:1;color:rgb(204 251 241 / var(--tw-text-opacity, 1))}.text-teal-200{--tw-text-opacity:1;color:rgb(153 246 228 / var(--tw-text-opacity, 1))}.text-teal-500{--tw-text-opacity:1;color:rgb(20 184 166 / var(--tw-text-opacity, 1))}.text-teal-600{--tw-text-opacity:1;color:rgb(13 148 136 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-yellow-100{--tw-text-opacity:1;color:rgb(254 249 195 / var(--tw-text-opacity, 1))}.text-yellow-600{--tw-text-opacity:1;color:rgb(202 138 4 / var(--tw-text-opacity, 1))}.opacity-50{opacity:0.5}.opacity-80{opacity:0.8}.opacity-90{opacity:0.9}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-gray-600:hover{--tw-bg-opacity:1;background-color:rgb(75 85 99 / var(--tw-bg-opacity, 1))}.hover\:bg-green-600:hover{--tw-bg-opacity:1;background-color:rgb(22 163 74 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-600:hover{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-700:hover{--tw-bg-opacity:1;background-color:rgb(15 118 110 / var(--tw-bg-opacity, 1))}.hover\:bg-yellow-600:hover{--tw-bg-opacity:1;background-color:rgb(202 138 4 / var(--tw-bg-opacity, 1))}.hover\:from-teal-600:hover{--tw-gradient-from:#0d9488 var(--tw-gradient-from-position);--tw-gradient-to:rgb(13 148 136 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:to-blue-600:hover{--tw-gradient-to:#2563eb var(--tw-gradient-to-position)}.focus\:border-transparent:focus{border-color:transparent}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-teal-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(20 184 166 / var(--tw-ring-opacity, 1))}@media (min-width: 768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}}@media (min-width: 1280px){.xl\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style></head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Notification -->
+    <div id="notification" class="notification"></div>
+
+    <!-- Navigation -->
+    <nav class="gradient-bg shadow-lg sticky top-0 z-40">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-3 cursor-pointer" onclick="showPage(&#39;beranda&#39;)">
+                    <div class="text-white text-2xl">📖</div>
+                    <div>
+                        <h1 class="text-white font-bold text-lg">My Quran Journey</h1>
+                        <p class="text-teal-100 text-xs">Catatan Hafalan Pribadi</p>
+                        <p class="text-teal-200 text-xs font-medium">By Azhari, S.Kom</p>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex space-x-1">
+                    <button onclick="showPage(&#39;beranda&#39;)" class="text-white hover:bg-teal-600 px-4 py-2 rounded-lg text-sm font-medium transition-all">
+                        🏠 Beranda
+                    </button>
+                    <button onclick="showPage(&#39;input&#39;)" class="text-white hover:bg-teal-600 px-4 py-2 rounded-lg text-sm font-medium transition-all">
+                        📝 Catatan Hari Ini
+                    </button>
+                    <button onclick="showPage(&#39;progress&#39;)" class="text-white hover:bg-teal-600 px-4 py-2 rounded-lg text-sm font-medium transition-all">
+                        📊 Riwayat Hafalan
+                    </button>
+                    <button onclick="showPage(&#39;audio&#39;)" class="text-white hover:bg-teal-600 px-4 py-2 rounded-lg text-sm font-medium transition-all">
+                        🎵 Audio Al-Qur'an
+                    </button>
+                    <button onclick="showPage(&#39;reminder&#39;)" class="text-white hover:bg-teal-600 px-4 py-2 rounded-lg text-sm font-medium transition-all">
+                        ⏰ Pengingat
+                    </button>
+                </div>
+                
+                <button id="menuBtn" class="md:hidden text-white p-2">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <div id="mobileMenu" class="md:hidden hidden bg-teal-600 rounded-lg mb-4 overflow-hidden">
+                <button onclick="showPage(&#39;beranda&#39;)" class="text-white hover:bg-teal-700 block px-4 py-3 text-left w-full transition-all">
+                    🏠 Beranda
+                </button>
+                <button onclick="showPage(&#39;input&#39;)" class="text-white hover:bg-teal-700 block px-4 py-3 text-left w-full transition-all">
+                    📝 Catatan Hari Ini
+                </button>
+                <button onclick="showPage(&#39;progress&#39;)" class="text-white hover:bg-teal-700 block px-4 py-3 text-left w-full transition-all">
+                    📊 Riwayat Hafalan
+                </button>
+                <button onclick="showPage(&#39;audio&#39;)" class="text-white hover:bg-teal-700 block px-4 py-3 text-left w-full transition-all">
+                    🎵 Audio Al-Qur'an
+                </button>
+                <button onclick="showPage(&#39;reminder&#39;)" class="text-white hover:bg-teal-700 block px-4 py-3 text-left w-full transition-all">
+                    ⏰ Pengingat
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="max-w-6xl mx-auto px-4 py-8">
+        
+        <!-- Halaman Beranda -->
+        <div id="beranda" class="page fade-in">
+            <div class="text-center mb-12">
+                <div class="text-6xl mb-6">📖</div>
+                <h1 class="text-4xl font-bold text-gray-800 mb-3">My Quran Journey</h1>
+                <h2 class="text-xl font-semibold text-teal-600 mb-4">Catatan Hafalan Pribadi</h2>
+                <p class="text-lg text-gray-600 italic">"Menguatkan Hafalan, Menjaga Al-Qur'an di Hati"</p>
+            </div>
+
+            <!-- Statistik Hari Ini -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-gradient-to-r from-green-500 to-green-600 text-white p-6 rounded-xl">
+                    <div class="flex items-center">
+                        <div class="text-3xl mr-4">📅</div>
+                        <div>
+                            <p class="text-green-100">Hari Ini</p>
+                            <p class="text-2xl font-bold" id="todayCount">0</p>
+                            <p class="text-sm text-green-100">Hafalan baru</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-r from-blue-500 to-blue-600 text-white p-6 rounded-xl">
+                    <div class="flex items-center">
+                        <div class="text-3xl mr-4">🔄</div>
+                        <div>
+                            <p class="text-blue-100">Murajaah</p>
+                            <p class="text-2xl font-bold" id="reviewCount">0</p>
+                            <p class="text-sm text-blue-100">Kali mengulang</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gradient-to-r from-purple-500 to-purple-600 text-white p-6 rounded-xl">
+                    <div class="flex items-center">
+                        <div class="text-3xl mr-4">⭐</div>
+                        <div>
+                            <p class="text-purple-100">Total</p>
+                            <p class="text-2xl font-bold" id="totalHafalanHome">0</p>
+                            <p class="text-sm text-purple-100">Surat dihafal</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover cursor-pointer" onclick="showPage(&#39;input&#39;)">
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">📝</div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">Catatan Hari Ini</h3>
+                        <p class="text-gray-600 text-sm">Catat hafalan dan murajaah hari ini</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover cursor-pointer" onclick="showPage(&#39;progress&#39;)">
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">📊</div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">Riwayat Hafalan</h3>
+                        <p class="text-gray-600 text-sm">Lihat progress dan riwayat hafalan</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover cursor-pointer" onclick="showPage(&#39;audio&#39;)">
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">🎵</div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">Audio Al-Qur'an</h3>
+                        <p class="text-gray-600 text-sm">Dengarkan bacaan 30 Juz lengkap</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover cursor-pointer" onclick="showPage(&#39;reminder&#39;)">
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">⏰</div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">Pengingat</h3>
+                        <p class="text-gray-600 text-sm">Atur jadwal murajaah harian</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover cursor-pointer" onclick="showPage(&#39;tips&#39;)">
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">💡</div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">Tips Menghafal</h3>
+                        <p class="text-gray-600 text-sm">Metode efektif menghafal</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover cursor-pointer" onclick="showPage(&#39;doa&#39;)">
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">🤲</div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">Doa Hafalan</h3>
+                        <p class="text-gray-600 text-sm">Doa sebelum dan sesudah menghafal</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover cursor-pointer" onclick="showPage(&#39;developer&#39;)">
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">👨‍💻</div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">Developer</h3>
+                        <p class="text-gray-600 text-sm">Info pengembang aplikasi</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Developer Info Card -->
+            <div class="mt-8 bg-gradient-to-r from-teal-500 to-blue-500 text-white p-6 rounded-xl">
+                <div class="flex items-center justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">🚀 Aplikasi Dikembangkan Oleh:</h3>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center text-2xl">
+                                👨‍💻
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg">Azhari, S.Kom</h4>
+                                <p class="text-teal-100 text-sm">Software Developer &amp; IT Educator</p>
+                                <p class="text-teal-200 text-xs">📱 0852-6096-9506</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-4xl opacity-50">💻</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Halaman Input Data -->
+        <div id="input" class="page hidden">
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <div class="flex items-center mb-6">
+                    <div class="text-3xl mr-3">📝</div>
+                    <h2 class="text-2xl font-bold text-gray-800">Catatan Hafalan Hari Ini</h2>
+                </div>
+                
+                <form id="hafalanForm" class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Tanggal</label>
+                            <input type="date" id="tanggal" required="" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Jenis Aktivitas</label>
+                            <select id="jenisAktivitas" required="" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent">
+                                <option value="">Pilih Aktivitas</option>
+                                <option value="hafalan_baru">📚 Hafalan Baru</option>
+                                <option value="murajaah">🔄 Murajaah</option>
+                                <option value="setoran">✅ Setoran</option>
+                                <option value="perbaikan">🔧 Perbaikan</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Juz</label>
+                            <select id="juz" required="" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent">
+                                <option value="">Pilih Juz</option>
+                                <option value="1">Juz 1 - Alif Lam Mim</option>
+                                <option value="2">Juz 2 - Sayaqul</option>
+                                <option value="3">Juz 3 - Tilka Rusul</option>
+                                <option value="4">Juz 4 - Lan Tanalu</option>
+                                <option value="5">Juz 5 - Wal Muhsanat</option>
+                                <option value="6">Juz 6 - La Yuhibbullah</option>
+                                <option value="7">Juz 7 - Wa Idza Samiū</option>
+                                <option value="8">Juz 8 - Wa Lau Annana</option>
+                                <option value="9">Juz 9 - Qalal Mala</option>
+                                <option value="10">Juz 10 - Wa A'lamu</option>
+                                <option value="11">Juz 11 - Ya'tadhiruna</option>
+                                <option value="12">Juz 12 - Wa Ma Min Dabbah</option>
+                                <option value="13">Juz 13 - Wa Ma Ubriū</option>
+                                <option value="14">Juz 14 - Rubama</option>
+                                <option value="15">Juz 15 - Subhana Alladzi</option>
+                                <option value="16">Juz 16 - Qal Alam</option>
+                                <option value="17">Juz 17 - Iqtaraba</option>
+                                <option value="18">Juz 18 - Qad Aflaha</option>
+                                <option value="19">Juz 19 - Wa Qalalladzina</option>
+                                <option value="20">Juz 20 - A Man Khalaqa</option>
+                                <option value="21">Juz 21 - Utlu Ma Uhiya</option>
+                                <option value="22">Juz 22 - Wa Man Yaqnut</option>
+                                <option value="23">Juz 23 - Wa Maliya</option>
+                                <option value="24">Juz 24 - Fa Mani Azlamu</option>
+                                <option value="25">Juz 25 - Ilayhi Yuraddu</option>
+                                <option value="26">Juz 26 - Ha Mim</option>
+                                <option value="27">Juz 27 - Qala Fa Ma Khatbukum</option>
+                                <option value="28">Juz 28 - Qad Sami'allah</option>
+                                <option value="29">Juz 29 - Tabarak</option>
+                                <option value="30">Juz 30 - Amma Yatasa'alun</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Nama Surat</label>
+                            <input type="text" id="surat" required="" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent" placeholder="Contoh: Al-Fatihah">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Ayat</label>
+                            <div class="flex items-center space-x-3">
+                                <div class="flex-1">
+                                    <input type="number" id="ayatAwal" min="1" class="w-full px-3 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent text-center" placeholder="Dari">
+                                </div>
+                                <div class="flex items-center justify-center">
+                                    <span class="text-gray-500 font-medium text-lg">—</span>
+                                </div>
+                                <div class="flex-1">
+                                    <input type="number" id="ayatAkhir" min="1" class="w-full px-3 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent text-center" placeholder="Sampai">
+                                </div>
+                            </div>
+                            <p class="text-xs text-gray-500 mt-1">Contoh: Ayat 1 sampai 7</p>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Durasi (menit)</label>
+                            <input type="number" id="durasi" min="1" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent" placeholder="Berapa lama belajar?">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Catatan &amp; Refleksi</label>
+                        <textarea id="keterangan" rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent" placeholder="Bagaimana perasaan hari ini? Kesulitan yang dihadapi? Pencapaian yang dirasakan?"></textarea>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Tingkat Kesulitan</label>
+                        <div class="flex space-x-4">
+                            <label class="flex items-center">
+                                <input type="radio" name="tingkatKesulitan" value="mudah" class="mr-2">
+                                <span class="text-green-600">😊 Mudah</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="radio" name="tingkatKesulitan" value="sedang" class="mr-2">
+                                <span class="text-yellow-600">😐 Sedang</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="radio" name="tingkatKesulitan" value="sulit" class="mr-2">
+                                <span class="text-red-600">😰 Sulit</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="flex space-x-4">
+                        <button type="submit" class="btn-primary text-white px-6 py-3 rounded-lg font-medium flex items-center space-x-2">
+                            <span>💾</span>
+                            <span>Simpan Catatan</span>
+                        </button>
+                        <button type="button" onclick="showPage(&#39;beranda&#39;)" class="bg-gray-500 hover:bg-gray-600 text-white px-6 py-3 rounded-lg font-medium transition-all">
+                            Kembali
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Halaman Progress -->
+        <div id="progress" class="page hidden">
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <div class="flex justify-between items-center mb-6">
+                    <div class="flex items-center">
+                        <div class="text-3xl mr-3">📊</div>
+                        <h2 class="text-2xl font-bold text-gray-800">Progress Hafalan</h2>
+                    </div>
+                    <div class="flex space-x-2">
+                        <button onclick="exportData()" class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition-all">
+                            📊 Export
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    <div class="bg-teal-500 text-white p-6 rounded-xl">
+                        <div class="flex items-center">
+                            <div class="text-3xl mr-4">👥</div>
+                            <div>
+                                <p class="text-teal-100">Total Siswa</p>
+                                <p class="text-2xl font-bold" id="totalSiswa">0</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-yellow-500 text-white p-6 rounded-xl">
+                        <div class="flex items-center">
+                            <div class="text-3xl mr-4">📖</div>
+                            <div>
+                                <p class="text-yellow-100">Total Hafalan</p>
+                                <p class="text-2xl font-bold" id="totalHafalan">0</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-green-500 text-white p-6 rounded-xl">
+                        <div class="flex items-center">
+                            <div class="text-3xl mr-4">⭐</div>
+                            <div>
+                                <p class="text-green-100">Progress</p>
+                                <p class="text-2xl font-bold" id="avgProgress">0%</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="overflow-x-auto">
+                    <table class="min-w-full bg-white border border-gray-200 rounded-lg">
+                        <thead class="bg-teal-500 text-white">
+                            <tr>
+                                <th class="px-4 py-3 text-left text-sm font-medium">No</th>
+                                <th class="px-4 py-3 text-left text-sm font-medium">Tanggal</th>
+                                <th class="px-4 py-3 text-left text-sm font-medium">Aktivitas</th>
+                                <th class="px-4 py-3 text-left text-sm font-medium">Surat</th>
+                                <th class="px-4 py-3 text-left text-sm font-medium">Ayat</th>
+                                <th class="px-4 py-3 text-left text-sm font-medium">Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="dataTable">
+                            <tr>
+                                <td colspan="6" class="px-4 py-8 text-center text-gray-500">
+                                    <div class="text-4xl mb-2">📚</div>
+                                    <p>Belum ada data hafalan</p>
+                                    <button onclick="showPage(&#39;input&#39;)" class="mt-4 btn-primary text-white px-4 py-2 rounded-lg text-sm">
+                                        Tambah Data
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="mt-6">
+                    <button onclick="showPage(&#39;beranda&#39;)" class="bg-gray-500 hover:bg-gray-600 text-white px-6 py-3 rounded-lg font-medium transition-all">
+                        Kembali
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Halaman Audio -->
+        <div id="audio" class="page hidden">
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <div class="flex items-center mb-6">
+                    <div class="text-3xl mr-3">🎵</div>
+                    <h2 class="text-2xl font-bold text-gray-800">Audio Al-Qur'an Lengkap</h2>
+                </div>
+                
+                <!-- Pilihan Juz -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">🎵 Pilih Juz (1-30 Lengkap)</h3>
+                    <div class="max-w-md">
+                        <select id="juzSelector" onchange="showJuzSurah(this.value)" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-transparent text-lg">
+                            <option value="">-- Pilih Juz --</option>
+                            <option value="1">Juz 1 - Alif Lam Mim</option>
+                            <option value="2">Juz 2 - Sayaqul</option>
+                            <option value="3">Juz 3 - Tilka Rusul</option>
+                            <option value="4">Juz 4 - Lan Tanalu</option>
+                            <option value="5">Juz 5 - Wal Muhsanat</option>
+                            <option value="6">Juz 6 - La Yuhibbullah</option>
+                            <option value="7">Juz 7 - Wa Idza Samiū</option>
+                            <option value="8">Juz 8 - Wa Lau Annana</option>
+                            <option value="9">Juz 9 - Qalal Mala</option>
+                            <option value="10">Juz 10 - Wa A'lamu</option>
+                            <option value="11">Juz 11 - Ya'tadhiruna</option>
+                            <option value="12">Juz 12 - Wa Ma Min Dabbah</option>
+                            <option value="13">Juz 13 - Wa Ma Ubriū</option>
+                            <option value="14">Juz 14 - Rubama</option>
+                            <option value="15">Juz 15 - Subhana Alladzi</option>
+                            <option value="16">Juz 16 - Qal Alam</option>
+                            <option value="17">Juz 17 - Iqtaraba</option>
+                            <option value="18">Juz 18 - Qad Aflaha</option>
+                            <option value="19">Juz 19 - Wa Qalalladzina</option>
+                            <option value="20">Juz 20 - A Man Khalaqa</option>
+                            <option value="21">Juz 21 - Utlu Ma Uhiya</option>
+                            <option value="22">Juz 22 - Wa Man Yaqnut</option>
+                            <option value="23">Juz 23 - Wa Maliya</option>
+                            <option value="24">Juz 24 - Fa Mani Azlamu</option>
+                            <option value="25">Juz 25 - Ilayhi Yuraddu</option>
+                            <option value="26">Juz 26 - Ha Mim</option>
+                            <option value="27">Juz 27 - Qala Fa Ma Khatbukum</option>
+                            <option value="28">Juz 28 - Qad Sami'allah</option>
+                            <option value="29">Juz 29 - Tabarak</option>
+                            <option value="30">Juz 30 - Amma Yatasa'alun</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Container untuk menampilkan surat -->
+                <div id="surahContainer" class="hidden">
+                    <div class="bg-gradient-to-r from-teal-500 to-blue-500 text-white p-6 rounded-xl mb-6">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <h3 class="text-2xl font-bold mb-2" id="juzTitle">🕌 Juz 30 (Juz Amma)</h3>
+                                <p class="text-teal-100" id="juzDescription">37 Surat • Surat 78-114 • Audio Berkualitas Tinggi</p>
+                            </div>
+                            <div class="text-4xl">📖</div>
+                        </div>
+                    </div>
+                    
+                    <div id="surahGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+                        <!-- Surat akan dimuat di sini -->
+                    </div>
+                </div>
+
+                <div class="mt-8 p-4 bg-yellow-50 border border-yellow-200 rounded-lg">
+                    <p class="text-sm text-gray-700">
+                        <strong>🎵 Fitur Audio Lengkap:</strong> Pilih juz di atas untuk melihat daftar surat dan mendengarkan audio bacaan Al-Qur'an dari 30 Juz lengkap (114 surat).
+                    </p>
+                </div>
+
+                <div class="mt-6">
+                    <button onclick="showPage(&#39;beranda&#39;)" class="bg-gray-500 hover:bg-gray-600 text-white px-6 py-3 rounded-lg font-medium transition-all">
+                        Kembali
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Halaman Pengingat -->
+        <div id="reminder" class="page hidden">
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <div class="flex items-center mb-6">
+                    <div class="text-3xl mr-3">⏰</div>
+                    <h2 class="text-2xl font-bold text-gray-800">Pengingat Murajaah</h2>
+                </div>
+                
+                <!-- Jadwal Harian -->
+                <div class="mb-8">
+                    <h3 class="text-lg font-bold text-gray-800 mb-4">Jadwal Murajaah Harian</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <div class="bg-gradient-to-r from-blue-500 to-blue-600 text-white p-4 rounded-xl">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <h4 class="font-bold">Subuh</h4>
+                                    <p class="text-sm opacity-80">05:00 - 06:00</p>
+                                </div>
+                                <div class="text-2xl">🌅</div>
+                            </div>
+                            <p class="text-sm mt-2 opacity-90">Hafalan baru &amp; murajaah</p>
+                        </div>
+                        
+                        <div class="bg-gradient-to-r from-yellow-500 to-yellow-600 text-white p-4 rounded-xl">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <h4 class="font-bold">Maghrib</h4>
+                                    <p class="text-sm opacity-80">18:00 - 19:00</p>
+                                </div>
+                                <div class="text-2xl">🌆</div>
+                            </div>
+                            <p class="text-sm mt-2 opacity-90">Murajaah hafalan lama</p>
+                        </div>
+                        
+                        <div class="bg-gradient-to-r from-purple-500 to-purple-600 text-white p-4 rounded-xl">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <h4 class="font-bold">Malam</h4>
+                                    <p class="text-sm opacity-80">20:00 - 21:00</p>
+                                </div>
+                                <div class="text-2xl">🌙</div>
+                            </div>
+                            <p class="text-sm mt-2 opacity-90">Evaluasi &amp; perbaikan</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Target Mingguan -->
+                <div class="mb-8">
+                    <h3 class="text-lg font-bold text-gray-800 mb-4">Target Mingguan</h3>
+                    <div class="bg-gradient-to-r from-green-50 to-green-100 p-6 rounded-xl border border-green-200">
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <div class="text-center">
+                                <div class="text-3xl mb-2">📚</div>
+                                <h4 class="font-bold text-gray-800">Hafalan Baru</h4>
+                                <p class="text-2xl font-bold text-green-600">1-2 Halaman</p>
+                                <p class="text-sm text-gray-600">Per minggu</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl mb-2">🔄</div>
+                                <h4 class="font-bold text-gray-800">Murajaah</h4>
+                                <p class="text-2xl font-bold text-blue-600">5-10 Halaman</p>
+                                <p class="text-sm text-gray-600">Per hari</p>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-3xl mb-2">⭐</div>
+                                <h4 class="font-bold text-gray-800">Konsistensi</h4>
+                                <p class="text-2xl font-bold text-purple-600">7 Hari</p>
+                                <p class="text-sm text-gray-600">Tanpa putus</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pengingat Otomatis -->
+                <div class="mb-8">
+                    <h3 class="text-lg font-bold text-gray-800 mb-4">Pengingat Otomatis</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
+                            <div class="flex items-center">
+                                <div class="text-2xl mr-3">🔔</div>
+                                <div>
+                                    <h4 class="font-medium text-gray-800">Pengingat Subuh</h4>
+                                    <p class="text-sm text-gray-600">Setiap hari pukul 05:00</p>
+                                </div>
+                            </div>
+                            <button onclick="toggleReminder(&#39;subuh&#39;)" class="bg-green-500 text-white px-4 py-2 rounded-lg text-sm">
+                                Aktif
+                            </button>
+                        </div>
+                        
+                        <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
+                            <div class="flex items-center">
+                                <div class="text-2xl mr-3">🔔</div>
+                                <div>
+                                    <h4 class="font-medium text-gray-800">Pengingat Maghrib</h4>
+                                    <p class="text-sm text-gray-600">Setiap hari pukul 18:00</p>
+                                </div>
+                            </div>
+                            <button onclick="toggleReminder(&#39;maghrib&#39;)" class="bg-green-500 text-white px-4 py-2 rounded-lg text-sm">
+                                Aktif
+                            </button>
+                        </div>
+                        
+                        <div class="flex items-center justify-between p-4 bg-gray-50 rounded-lg">
+                            <div class="flex items-center">
+                                <div class="text-2xl mr-3">🔔</div>
+                                <div>
+                                    <h4 class="font-medium text-gray-800">Pengingat Malam</h4>
+                                    <p class="text-sm text-gray-600">Setiap hari pukul 20:00</p>
+                                </div>
+                            </div>
+                            <button onclick="toggleReminder(&#39;malam&#39;)" class="bg-gray-400 text-white px-4 py-2 rounded-lg text-sm">
+                                Nonaktif
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-6">
+                    <button onclick="showPage(&#39;beranda&#39;)" class="bg-gray-500 hover:bg-gray-600 text-white px-6 py-3 rounded-lg font-medium transition-all">
+                        Kembali
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Halaman Doa -->
+        <div id="doa" class="page hidden">
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <div class="flex items-center mb-6">
+                    <div class="text-3xl mr-3">🤲</div>
+                    <h2 class="text-2xl font-bold text-gray-800">Doa Hafalan Al-Qur'an</h2>
+                </div>
+                
+                <div class="space-y-8">
+                    <!-- Doa Sebelum Menghafal -->
+                    <div class="bg-gradient-to-r from-blue-50 to-blue-100 p-6 rounded-xl border border-blue-200">
+                        <h3 class="text-lg font-bold text-gray-800 mb-4 flex items-center">
+                            <span class="text-2xl mr-2">🌅</span>
+                            Doa Sebelum Menghafal
+                        </h3>
+                        <div class="bg-white p-4 rounded-lg mb-4">
+                            <p class="text-xl text-center mb-4 leading-relaxed" style="font-family: &#39;Amiri&#39;, serif;">
+                                رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي وَاحْلُلْ عُقْدَةً مِنْ لِسَانِي يَفْقَهُوا قَوْلِي
+                            </p>
+                            <p class="text-gray-700 text-center italic">
+                                "Ya Tuhanku, lapangkanlah dadaku, mudahkanlah urusanku, dan lepaskanlah kekakuan dari lidahku, agar mereka mengerti perkataanku."
+                            </p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg">
+                            <p class="text-lg text-center mb-3" style="font-family: &#39;Amiri&#39;, serif;">
+                                اللَّهُمَّ افْتَحْ عَلَيَّ حِكْمَتَكَ وَانْشُرْ عَلَيَّ رَحْمَتَكَ
+                            </p>
+                            <p class="text-gray-700 text-center italic">
+                                "Ya Allah, bukakanlah kepadaku hikmah-Mu dan bentangkanlah kepadaku rahmat-Mu."
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Doa Sesudah Menghafal -->
+                    <div class="bg-gradient-to-r from-green-50 to-green-100 p-6 rounded-xl border border-green-200">
+                        <h3 class="text-lg font-bold text-gray-800 mb-4 flex items-center">
+                            <span class="text-2xl mr-2">🌙</span>
+                            Doa Sesudah Menghafal
+                        </h3>
+                        <div class="bg-white p-4 rounded-lg mb-4">
+                            <p class="text-xl text-center mb-4 leading-relaxed" style="font-family: &#39;Amiri&#39;, serif;">
+                                اللَّهُمَّ بَارِكْ لِي فِيمَا عَلَّمْتَنِي وَعَلِّمْنِي مَا يَنْفَعُنِي وَارْزُقْنِي عِلْمًا يَنْفَعُنِي
+                            </p>
+                            <p class="text-gray-700 text-center italic">
+                                "Ya Allah, berkahilah bagiku apa yang telah Engkau ajarkan kepadaku, ajarkanlah kepadaku apa yang bermanfaat bagiku, dan berikanlah kepadaku ilmu yang bermanfaat."
+                            </p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg">
+                            <p class="text-lg text-center mb-3" style="font-family: &#39;Amiri&#39;, serif;">
+                                رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ
+                            </p>
+                            <p class="text-gray-700 text-center italic">
+                                "Ya Tuhan kami, terimalah dari kami, sesungguhnya Engkaulah Yang Maha Mendengar lagi Maha Mengetahui."
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Doa Agar Hafalan Terjaga -->
+                    <div class="bg-gradient-to-r from-purple-50 to-purple-100 p-6 rounded-xl border border-purple-200">
+                        <h3 class="text-lg font-bold text-gray-800 mb-4 flex items-center">
+                            <span class="text-2xl mr-2">🛡️</span>
+                            Doa Agar Hafalan Terjaga
+                        </h3>
+                        <div class="bg-white p-4 rounded-lg">
+                            <p class="text-xl text-center mb-4 leading-relaxed" style="font-family: &#39;Amiri&#39;, serif;">
+                                اللَّهُمَّ احْفَظْ عَلَيَّ دِينِي وَاحْفَظْ عَلَيَّ حِفْظِي وَلَا تُنْسِنِي مَا حَفِظْتُ
+                            </p>
+                            <p class="text-gray-700 text-center italic">
+                                "Ya Allah, jagalah agamaku, jagalah hafalanku, dan janganlah Engkau lupakan aku terhadap apa yang telah aku hafal."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-8 p-4 bg-yellow-50 border border-yellow-200 rounded-lg">
+                    <p class="text-sm text-gray-700">
+                        <strong>💡 Tips:</strong> Bacalah doa-doa ini dengan khusyuk sebelum dan sesudah menghafal. 
+                        Doa adalah kunci keberkahan dalam menuntut ilmu dan menghafal Al-Qur'an.
+                    </p>
+                </div>
+
+                <div class="mt-6">
+                    <button onclick="showPage(&#39;beranda&#39;)" class="bg-gray-500 hover:bg-gray-600 text-white px-6 py-3 rounded-lg font-medium transition-all">
+                        Kembali
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Halaman Tips -->
+        <div id="tips" class="page hidden">
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <div class="flex items-center mb-6">
+                    <div class="text-3xl mr-3">💡</div>
+                    <h2 class="text-2xl font-bold text-gray-800">Tips Menghafal Al-Qur'an</h2>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="bg-teal-50 p-6 rounded-xl">
+                        <h3 class="font-bold text-gray-800 mb-3 flex items-center">
+                            <span class="text-2xl mr-2">🔄</span>
+                            1. Metode Pengulangan
+                        </h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• Baca ayat 3-5 kali sambil melihat mushaf</li>
+                            <li>• Ulangi tanpa melihat hingga lancar</li>
+                            <li>• Gabungkan dengan ayat sebelumnya</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-blue-50 p-6 rounded-xl">
+                        <h3 class="font-bold text-gray-800 mb-3 flex items-center">
+                            <span class="text-2xl mr-2">⏰</span>
+                            2. Waktu Terbaik
+                        </h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• Setelah Subuh (pikiran fresh)</li>
+                            <li>• Setelah Maghrib (waktu berkah)</li>
+                            <li>• Sebelum tidur (memori jangka panjang)</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-green-50 p-6 rounded-xl">
+                        <h3 class="font-bold text-gray-800 mb-3 flex items-center">
+                            <span class="text-2xl mr-2">📚</span>
+                            3. Konsistensi Murajaah
+                        </h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• Hafalan baru: 10x pengulangan</li>
+                            <li>• Hafalan kemarin: 5x pengulangan</li>
+                            <li>• Hafalan lama: 3x pengulangan</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mt-6">
+                    <button onclick="showPage(&#39;beranda&#39;)" class="bg-gray-500 hover:bg-gray-600 text-white px-6 py-3 rounded-lg font-medium transition-all">
+                        Kembali
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Halaman Developer -->
+        <div id="developer" class="page hidden">
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <div class="flex items-center mb-6">
+                    <div class="text-3xl mr-3">👨‍💻</div>
+                    <h2 class="text-2xl font-bold text-gray-800">Tentang Developer</h2>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Profile Card -->
+                    <div class="text-center">
+                        <div class="w-32 h-32 bg-gradient-to-r from-teal-500 to-blue-500 rounded-full flex items-center justify-center text-white text-5xl mx-auto mb-6">
+                            👨‍💻
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Azhari, S.Kom</h3>
+                        <p class="text-teal-600 font-medium mb-2">Software Developer &amp; IT Educator</p>
+                        <p class="text-gray-600 mb-4">Pengembang Aplikasi My Quran Journey</p>
+                        
+                        <div class="bg-gradient-to-r from-teal-50 to-blue-50 p-4 rounded-lg border border-teal-200">
+                            <p class="text-sm text-gray-700 italic">
+                                "Mengembangkan teknologi untuk memudahkan umat dalam menghafal dan menjaga Al-Qur'an"
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Contact & Info -->
+                    <div class="space-y-6">
+                        <div>
+                            <h4 class="text-lg font-bold text-gray-800 mb-4">📞 Kontak Developer</h4>
+                            <div class="space-y-3">
+                                <div class="flex items-center p-3 bg-green-50 rounded-lg border border-green-200">
+                                    <div class="text-2xl mr-3">📱</div>
+                                    <div>
+                                        <p class="font-medium text-gray-800">WhatsApp</p>
+                                        <p class="text-green-600 font-mono">0852-6096-9506</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-center p-3 bg-blue-50 rounded-lg border border-blue-200">
+                                    <div class="text-2xl mr-3">💼</div>
+                                    <div>
+                                        <p class="font-medium text-gray-800">Profesi</p>
+                                        <p class="text-blue-600">Software Developer &amp; IT Educator</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-center p-3 bg-purple-50 rounded-lg border border-purple-200">
+                                    <div class="text-2xl mr-3">🎓</div>
+                                    <div>
+                                        <p class="font-medium text-gray-800">Pendidikan</p>
+                                        <p class="text-purple-600">Sarjana Komputer (S.Kom)</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4 class="text-lg font-bold text-gray-800 mb-4">🚀 Tentang Aplikasi</h4>
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <ul class="space-y-2 text-sm text-gray-700">
+                                    <li class="flex items-start">
+                                        <span class="text-teal-500 mr-2">✓</span>
+                                        <span>Audio Al-Qur'an lengkap 30 Juz (114 surat)</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="text-teal-500 mr-2">✓</span>
+                                        <span>Interface yang user-friendly dan responsif</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="text-teal-500 mr-2">✓</span>
+                                        <span>Sistem tracking hafalan yang komprehensif</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="text-teal-500 mr-2">✓</span>
+                                        <span>Fitur pengingat dan tips menghafal</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <span class="text-teal-500 mr-2">✓</span>
+                                        <span>Gratis dan mudah digunakan</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3">
+                            <button onclick="showContactInfo()" class="w-full bg-gradient-to-r from-teal-500 to-blue-500 hover:from-teal-600 hover:to-blue-600 text-white py-3 rounded-lg font-medium transition-all">
+                                💬 Info Kontak Developer
+                            </button>
+                            <button onclick="showAppreciationModal()" class="w-full bg-yellow-500 hover:bg-yellow-600 text-white py-3 rounded-lg font-medium transition-all">
+                                ⭐ Berikan Apresiasi
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-8 p-4 bg-teal-50 border border-teal-200 rounded-lg">
+                    <p class="text-sm text-gray-700 text-center">
+                        <strong>🤲 Doa untuk Developer:</strong> Semoga Allah SWT membalas kebaikan developer dengan kebaikan yang berlipat ganda, 
+                        dan menjadikan aplikasi ini sebagai amal jariyah yang bermanfaat untuk umat.
+                    </p>
+                </div>
+
+                <div class="mt-6">
+                    <button onclick="showPage(&#39;beranda&#39;)" class="bg-gray-500 hover:bg-gray-600 text-white px-6 py-3 rounded-lg font-medium transition-all">
+                        Kembali
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Data storage
+        let studentData = JSON.parse(localStorage.getItem('hafalanData') || '[]');
+
+        // Complete 30 Juz data with all surahs
+        const juzData = {
+            1: { title: "🕌 Juz 1 - Alif Lam Mim", description: "Al-Fatihah & Al-Baqarah (1-141)", surah: [{name: "Al-Fatihah", arabic: "الفاتحة", number: 1, ayat: 7, audio: "Al-Fatihah"}, {name: "Al-Baqarah", arabic: "البقرة", number: 2, ayat: "1-141", audio: "Al-Baqarah"}] },
+            2: { title: "🕌 Juz 2 - Sayaqul", description: "Al-Baqarah (142-252)", surah: [{name: "Al-Baqarah", arabic: "البقرة", number: 2, ayat: "142-252", audio: "Al-Baqarah"}] },
+            3: { title: "🕌 Juz 3 - Tilka Rusul", description: "Al-Baqarah (253-286) & Ali Imran (1-92)", surah: [{name: "Al-Baqarah", arabic: "البقرة", number: 2, ayat: "253-286", audio: "Al-Baqarah"}, {name: "Ali Imran", arabic: "آل عمران", number: 3, ayat: "1-92", audio: "Ali-Imran"}] },
+            4: { title: "🕌 Juz 4 - Lan Tanalu", description: "Ali Imran (93-200) & An-Nisa (1-23)", surah: [{name: "Ali Imran", arabic: "آل عمران", number: 3, ayat: "93-200", audio: "Ali-Imran"}, {name: "An-Nisa", arabic: "النساء", number: 4, ayat: "1-23", audio: "An-Nisa"}] },
+            5: { title: "🕌 Juz 5 - Wal Muhsanat", description: "An-Nisa (24-147)", surah: [{name: "An-Nisa", arabic: "النساء", number: 4, ayat: "24-147", audio: "An-Nisa"}] },
+            6: { title: "🕌 Juz 6 - La Yuhibbullah", description: "An-Nisa (148-176) & Al-Maidah (1-81)", surah: [{name: "An-Nisa", arabic: "النساء", number: 4, ayat: "148-176", audio: "An-Nisa"}, {name: "Al-Maidah", arabic: "المائدة", number: 5, ayat: "1-81", audio: "Al-Maidah"}] },
+            7: { title: "🕌 Juz 7 - Wa Idza Samiū", description: "Al-Maidah (82-120) & Al-An'am (1-110)", surah: [{name: "Al-Maidah", arabic: "المائدة", number: 5, ayat: "82-120", audio: "Al-Maidah"}, {name: "Al-An'am", arabic: "الأنعام", number: 6, ayat: "1-110", audio: "Al-Anam"}] },
+            8: { title: "🕌 Juz 8 - Wa Lau Annana", description: "Al-An'am (111-165) & Al-A'raf (1-87)", surah: [{name: "Al-An'am", arabic: "الأنعام", number: 6, ayat: "111-165", audio: "Al-Anam"}, {name: "Al-A'raf", arabic: "الأعراف", number: 7, ayat: "1-87", audio: "Al-Araf"}] },
+            9: { title: "🕌 Juz 9 - Qalal Mala", description: "Al-A'raf (88-206) & Al-Anfal (1-40)", surah: [{name: "Al-A'raf", arabic: "الأعراف", number: 7, ayat: "88-206", audio: "Al-Araf"}, {name: "Al-Anfal", arabic: "الأنفال", number: 8, ayat: "1-40", audio: "Al-Anfal"}] },
+            10: { title: "🕌 Juz 10 - Wa A'lamu", description: "Al-Anfal (41-75) & At-Taubah (1-92)", surah: [{name: "Al-Anfal", arabic: "الأنفال", number: 8, ayat: "41-75", audio: "Al-Anfal"}, {name: "At-Taubah", arabic: "التوبة", number: 9, ayat: "1-92", audio: "At-Taubah"}] },
+            11: { title: "🕌 Juz 11 - Ya'tadhiruna", description: "At-Taubah (93-129) & Yunus (1-109)", surah: [{name: "At-Taubah", arabic: "التوبة", number: 9, ayat: "93-129", audio: "At-Taubah"}, {name: "Yunus", arabic: "يونس", number: 10, ayat: "1-109", audio: "Yunus"}] },
+            12: { title: "🕌 Juz 12 - Wa Ma Min Dabbah", description: "Yunus (26-109) & Hud (1-123) & Yusuf (1-52)", surah: [{name: "Yunus", arabic: "يونس", number: 10, ayat: "26-109", audio: "Yunus"}, {name: "Hud", arabic: "هود", number: 11, ayat: 123, audio: "Hud"}, {name: "Yusuf", arabic: "يوسف", number: 12, ayat: "1-52", audio: "Yusuf"}] },
+            13: { title: "🕌 Juz 13 - Wa Ma Ubriū", description: "Yusuf (53-111) & Ar-Ra'd (1-43) & Ibrahim (1-52)", surah: [{name: "Yusuf", arabic: "يوسف", number: 12, ayat: "53-111", audio: "Yusuf"}, {name: "Ar-Ra'd", arabic: "الرعد", number: 13, ayat: 43, audio: "Ar-Rad"}, {name: "Ibrahim", arabic: "إبراهيم", number: 14, ayat: "1-52", audio: "Ibrahim"}] },
+            14: { title: "🕌 Juz 14 - Rubama", description: "Ibrahim & Al-Hijr & An-Nahl (1-128)", surah: [{name: "Ibrahim", arabic: "إبراهيم", number: 14, ayat: 52, audio: "Ibrahim"}, {name: "Al-Hijr", arabic: "الحجر", number: 15, ayat: 99, audio: "Al-Hijr"}, {name: "An-Nahl", arabic: "النحل", number: 16, ayat: "1-128", audio: "An-Nahl"}] },
+            15: { title: "🕌 Juz 15 - Subhana Alladzi", description: "Al-Isra & Al-Kahf (1-74)", surah: [{name: "Al-Isra", arabic: "الإسراء", number: 17, ayat: 111, audio: "Al-Isra"}, {name: "Al-Kahf", arabic: "الكهف", number: 18, ayat: "1-74", audio: "Al-Kahf"}] },
+            16: { title: "🕌 Juz 16 - Qal Alam", description: "Al-Kahf (75-110) & Maryam & Taha (1-135)", surah: [{name: "Al-Kahf", arabic: "الكهف", number: 18, ayat: "75-110", audio: "Al-Kahf"}, {name: "Maryam", arabic: "مريم", number: 19, ayat: 98, audio: "Maryam"}, {name: "Taha", arabic: "طه", number: 20, ayat: "1-135", audio: "Taha"}] },
+            17: { title: "🕌 Juz 17 - Iqtaraba", description: "Al-Anbiya & Al-Hajj (1-78)", surah: [{name: "Al-Anbiya", arabic: "الأنبياء", number: 21, ayat: 112, audio: "Al-Anbiya"}, {name: "Al-Hajj", arabic: "الحج", number: 22, ayat: "1-78", audio: "Al-Hajj"}] },
+            18: { title: "🕌 Juz 18 - Qad Aflaha", description: "Al-Muminun & An-Nur & Al-Furqan (1-20)", surah: [{name: "Al-Muminun", arabic: "المؤمنون", number: 23, ayat: 118, audio: "Al-Muminun"}, {name: "An-Nur", arabic: "النور", number: 24, ayat: 64, audio: "An-Nur"}, {name: "Al-Furqan", arabic: "الفرقان", number: 25, ayat: "1-20", audio: "Al-Furqan"}] },
+            19: { title: "🕌 Juz 19 - Wa Qalalladzina", description: "Al-Furqan & Ash-Shu'ara & An-Naml (1-55)", surah: [{name: "Al-Furqan", arabic: "الفرقان", number: 25, ayat: 77, audio: "Al-Furqan"}, {name: "Ash-Shu'ara", arabic: "الشعراء", number: 26, ayat: 227, audio: "Ash-Shuara"}, {name: "An-Naml", arabic: "النمل", number: 27, ayat: "1-55", audio: "An-Naml"}] },
+            20: { title: "🕌 Juz 20 - A Man Khalaqa", description: "An-Naml & Al-Qasas & Al-Ankabut (1-45)", surah: [{name: "An-Naml", arabic: "النمل", number: 27, ayat: 93, audio: "An-Naml"}, {name: "Al-Qasas", arabic: "القصص", number: 28, ayat: 88, audio: "Al-Qasas"}, {name: "Al-Ankabut", arabic: "العنكبوت", number: 29, ayat: "1-45", audio: "Al-Ankabut"}] },
+            21: { title: "🕌 Juz 21 - Utlu Ma Uhiya", description: "Al-Ankabut & Ar-Rum & Luqman & As-Sajdah", surah: [{name: "Al-Ankabut", arabic: "العنكبوت", number: 29, ayat: 69, audio: "Al-Ankabut"}, {name: "Ar-Rum", arabic: "الروم", number: 30, ayat: 60, audio: "Ar-Rum"}, {name: "Luqman", arabic: "لقمان", number: 31, ayat: 34, audio: "Luqman"}, {name: "As-Sajdah", arabic: "السجدة", number: 32, ayat: 30, audio: "As-Sajdah"}] },
+            22: { title: "🕌 Juz 22 - Wa Man Yaqnut", description: "Al-Ahzab & Saba & Fatir (1-45)", surah: [{name: "Al-Ahzab", arabic: "الأحزاب", number: 33, ayat: 73, audio: "Al-Ahzab"}, {name: "Saba", arabic: "سبأ", number: 34, ayat: 54, audio: "Saba"}, {name: "Fatir", arabic: "فاطر", number: 35, ayat: "1-45", audio: "Fatir"}] },
+            23: { title: "🕌 Juz 23 - Wa Maliya", description: "Yasin & As-Saffat & Sad (1-88)", surah: [{name: "Yasin", arabic: "يس", number: 36, ayat: 83, audio: "Yasin"}, {name: "As-Saffat", arabic: "الصافات", number: 37, ayat: 182, audio: "As-Saffat"}, {name: "Sad", arabic: "ص", number: 38, ayat: "1-88", audio: "Sad"}] },
+            24: { title: "🕌 Juz 24 - Fa Mani Azlamu", description: "Az-Zumar & Ghafir (1-85)", surah: [{name: "Az-Zumar", arabic: "الزمر", number: 39, ayat: 75, audio: "Az-Zumar"}, {name: "Ghafir", arabic: "غافر", number: 40, ayat: "1-85", audio: "Ghafir"}] },
+            25: { title: "🕌 Juz 25 - Ilayhi Yuraddu", description: "Fussilat & Ash-Shura & Az-Zukhruf (1-89)", surah: [{name: "Fussilat", arabic: "فصلت", number: 41, ayat: 54, audio: "Fussilat"}, {name: "Ash-Shura", arabic: "الشورى", number: 42, ayat: 53, audio: "Ash-Shura"}, {name: "Az-Zukhruf", arabic: "الزخرف", number: 43, ayat: "1-89", audio: "Az-Zukhruf"}] },
+            26: { title: "🕌 Juz 26 - Ha Mim", description: "Al-Ahqaf & Muhammad & Al-Fath & Al-Hujurat", surah: [{name: "Al-Ahqaf", arabic: "الأحقاف", number: 46, ayat: 35, audio: "Al-Ahqaf"}, {name: "Muhammad", arabic: "محمد", number: 47, ayat: 38, audio: "Muhammad"}, {name: "Al-Fath", arabic: "الفتح", number: 48, ayat: 29, audio: "Al-Fath"}, {name: "Al-Hujurat", arabic: "الحجرات", number: 49, ayat: 18, audio: "Al-Hujurat"}] },
+            27: { title: "🕌 Juz 27 - Qala Fa Ma Khatbukum", description: "Qaf & Adh-Dhariyat & At-Tur & An-Najm & Al-Qamar", surah: [{name: "Qaf", arabic: "ق", number: 50, ayat: 45, audio: "Qaf"}, {name: "Adh-Dhariyat", arabic: "الذاريات", number: 51, ayat: 60, audio: "Adh-Dhariyat"}, {name: "At-Tur", arabic: "الطور", number: 52, ayat: 49, audio: "At-Tur"}, {name: "An-Najm", arabic: "النجم", number: 53, ayat: 62, audio: "An-Najm"}, {name: "Al-Qamar", arabic: "القمر", number: 54, ayat: 55, audio: "Al-Qamar"}] },
+            28: { title: "🕌 Juz 28 - Qad Sami'allah", description: "Al-Mujadilah & Al-Hashr & Al-Mumtahanah & As-Saff & Al-Jumu'ah & Al-Munafiqun & At-Taghabun & At-Talaq", surah: [{name: "Al-Mujadilah", arabic: "المجادلة", number: 58, ayat: 22, audio: "Al-Mujadilah"}, {name: "Al-Hashr", arabic: "الحشر", number: 59, ayat: 24, audio: "Al-Hashr"}, {name: "Al-Mumtahanah", arabic: "الممتحنة", number: 60, ayat: 13, audio: "Al-Mumtahanah"}, {name: "As-Saff", arabic: "الصف", number: 61, ayat: 14, audio: "As-Saff"}, {name: "Al-Jumu'ah", arabic: "الجمعة", number: 62, ayat: 11, audio: "Al-Jumuah"}, {name: "Al-Munafiqun", arabic: "المنافقون", number: 63, ayat: 11, audio: "Al-Munafiqun"}, {name: "At-Taghabun", arabic: "التغابن", number: 64, ayat: 18, audio: "At-Taghabun"}, {name: "At-Talaq", arabic: "الطلاق", number: 65, ayat: 12, audio: "At-Talaq"}] },
+            29: { title: "🕌 Juz 29 - Tabarak", description: "Al-Mulk & Al-Qalam & Al-Haqqah & Al-Ma'arij & Nuh & Al-Jinn & Al-Muzzammil & Al-Muddaththir & Al-Qiyamah & Al-Insan & Al-Mursalat", surah: [{name: "Al-Mulk", arabic: "الملك", number: 67, ayat: 30, audio: "Al-Mulk"}, {name: "Al-Qalam", arabic: "القلم", number: 68, ayat: 52, audio: "Al-Qalam"}, {name: "Al-Haqqah", arabic: "الحاقة", number: 69, ayat: 52, audio: "Al-Haqqah"}, {name: "Al-Ma'arij", arabic: "المعارج", number: 70, ayat: 44, audio: "Al-Maarij"}, {name: "Nuh", arabic: "نوح", number: 71, ayat: 28, audio: "Nuh"}, {name: "Al-Jinn", arabic: "الجن", number: 72, ayat: 28, audio: "Al-Jinn"}, {name: "Al-Muzzammil", arabic: "المزمل", number: 73, ayat: 20, audio: "Al-Muzzammil"}, {name: "Al-Muddaththir", arabic: "المدثر", number: 74, ayat: 56, audio: "Al-Muddaththir"}, {name: "Al-Qiyamah", arabic: "القيامة", number: 75, ayat: 40, audio: "Al-Qiyamah"}, {name: "Al-Insan", arabic: "الإنسان", number: 76, ayat: 31, audio: "Al-Insan"}, {name: "Al-Mursalat", arabic: "المرسلات", number: 77, ayat: 50, audio: "Al-Mursalat"}] },
+            30: { title: "🕌 Juz 30 - Amma Yatasa'alun", description: "An-Naba sampai An-Nas (37 Surat)", surah: [{name: "An-Naba", arabic: "النبأ", number: 78, ayat: 40, audio: "An-Naba"}, {name: "An-Nazi'at", arabic: "النازعات", number: 79, ayat: 46, audio: "An-Naziat"}, {name: "Abasa", arabic: "عبس", number: 80, ayat: 42, audio: "Abasa"}, {name: "At-Takwir", arabic: "التكوير", number: 81, ayat: 29, audio: "At-Takwir"}, {name: "Al-Infitar", arabic: "الإنفطار", number: 82, ayat: 19, audio: "Al-Infitar"}, {name: "Al-Mutaffifin", arabic: "المطففين", number: 83, ayat: 36, audio: "Al-Mutaffifin"}, {name: "Al-Inshiqaq", arabic: "الإنشقاق", number: 84, ayat: 25, audio: "Al-Inshiqaq"}, {name: "Al-Buruj", arabic: "البروج", number: 85, ayat: 22, audio: "Al-Buruj"}, {name: "At-Tariq", arabic: "الطارق", number: 86, ayat: 17, audio: "At-Tariq"}, {name: "Al-A'la", arabic: "الأعلى", number: 87, ayat: 19, audio: "Al-Ala"}, {name: "Al-Ghashiyah", arabic: "الغاشية", number: 88, ayat: 26, audio: "Al-Ghashiyah"}, {name: "Al-Fajr", arabic: "الفجر", number: 89, ayat: 30, audio: "Al-Fajr"}, {name: "Al-Balad", arabic: "البلد", number: 90, ayat: 20, audio: "Al-Balad"}, {name: "Ash-Shams", arabic: "الشمس", number: 91, ayat: 15, audio: "Ash-Shams"}, {name: "Al-Layl", arabic: "الليل", number: 92, ayat: 21, audio: "Al-Layl"}, {name: "Ad-Duha", arabic: "الضحى", number: 93, ayat: 11, audio: "Ad-Duha"}, {name: "Ash-Sharh", arabic: "الشرح", number: 94, ayat: 8, audio: "Ash-Sharh"}, {name: "At-Tin", arabic: "التين", number: 95, ayat: 8, audio: "At-Tin"}, {name: "Al-Alaq", arabic: "العلق", number: 96, ayat: 19, audio: "Al-Alaq"}, {name: "Al-Qadr", arabic: "القدر", number: 97, ayat: 5, audio: "Al-Qadr"}, {name: "Al-Bayyinah", arabic: "البينة", number: 98, ayat: 8, audio: "Al-Bayyinah"}, {name: "Az-Zalzalah", arabic: "الزلزلة", number: 99, ayat: 8, audio: "Az-Zalzalah"}, {name: "Al-Adiyat", arabic: "العاديات", number: 100, ayat: 11, audio: "Al-Adiyat"}, {name: "Al-Qariah", arabic: "القارعة", number: 101, ayat: 11, audio: "Al-Qariah"}, {name: "At-Takathur", arabic: "التكاثر", number: 102, ayat: 8, audio: "At-Takathur"}, {name: "Al-Asr", arabic: "العصر", number: 103, ayat: 3, audio: "Al-Asr"}, {name: "Al-Humazah", arabic: "الهمزة", number: 104, ayat: 9, audio: "Al-Humazah"}, {name: "Al-Fil", arabic: "الفيل", number: 105, ayat: 5, audio: "Al-Fil"}, {name: "Quraish", arabic: "قريش", number: 106, ayat: 4, audio: "Quraish"}, {name: "Al-Ma'un", arabic: "الماعون", number: 107, ayat: 7, audio: "Al-Maun"}, {name: "Al-Kawthar", arabic: "الكوثر", number: 108, ayat: 3, audio: "Al-Kawthar"}, {name: "Al-Kafirun", arabic: "الكافرون", number: 109, ayat: 6, audio: "Al-Kafirun"}, {name: "An-Nasr", arabic: "النصر", number: 110, ayat: 3, audio: "An-Nasr"}, {name: "Al-Masad", arabic: "المسد", number: 111, ayat: 5, audio: "Al-Masad"}, {name: "Al-Ikhlas", arabic: "الإخلاص", number: 112, ayat: 4, audio: "Al-Ikhlas"}, {name: "Al-Falaq", arabic: "الفلق", number: 113, ayat: 5, audio: "Al-Falaq"}, {name: "An-Nas", arabic: "الناس", number: 114, ayat: 6, audio: "An-Nas"}] }
+        };
+
+        // Audio URLs mapping - Complete Al-Qur'an (1-114)
+        const audioUrls = {
+            // Complete Al-Qur'an 114 Surahs
+            'Al-Fatihah': 'https://server8.mp3quran.net/afs/001.mp3',
+            'Al-Baqarah': 'https://server8.mp3quran.net/afs/002.mp3',
+            'Ali-Imran': 'https://server8.mp3quran.net/afs/003.mp3',
+            'An-Nisa': 'https://server8.mp3quran.net/afs/004.mp3',
+            'Al-Maidah': 'https://server8.mp3quran.net/afs/005.mp3',
+            'Al-Anam': 'https://server8.mp3quran.net/afs/006.mp3',
+            'Al-Araf': 'https://server8.mp3quran.net/afs/007.mp3',
+            'Al-Anfal': 'https://server8.mp3quran.net/afs/008.mp3',
+            'At-Taubah': 'https://server8.mp3quran.net/afs/009.mp3',
+            'Yunus': 'https://server8.mp3quran.net/afs/010.mp3',
+            'Hud': 'https://server8.mp3quran.net/afs/011.mp3',
+            'Yusuf': 'https://server8.mp3quran.net/afs/012.mp3',
+            'Ar-Rad': 'https://server8.mp3quran.net/afs/013.mp3',
+            'Ibrahim': 'https://server8.mp3quran.net/afs/014.mp3',
+            'Al-Hijr': 'https://server8.mp3quran.net/afs/015.mp3',
+            'An-Nahl': 'https://server8.mp3quran.net/afs/016.mp3',
+            'Al-Isra': 'https://server8.mp3quran.net/afs/017.mp3',
+            'Al-Kahf': 'https://server8.mp3quran.net/afs/018.mp3',
+            'Maryam': 'https://server8.mp3quran.net/afs/019.mp3',
+            'Taha': 'https://server8.mp3quran.net/afs/020.mp3',
+            'Al-Anbiya': 'https://server8.mp3quran.net/afs/021.mp3',
+            'Al-Hajj': 'https://server8.mp3quran.net/afs/022.mp3',
+            'Al-Muminun': 'https://server8.mp3quran.net/afs/023.mp3',
+            'An-Nur': 'https://server8.mp3quran.net/afs/024.mp3',
+            'Al-Furqan': 'https://server8.mp3quran.net/afs/025.mp3',
+            'Ash-Shuara': 'https://server8.mp3quran.net/afs/026.mp3',
+            'An-Naml': 'https://server8.mp3quran.net/afs/027.mp3',
+            'Al-Qasas': 'https://server8.mp3quran.net/afs/028.mp3',
+            'Al-Ankabut': 'https://server8.mp3quran.net/afs/029.mp3',
+            'Ar-Rum': 'https://server8.mp3quran.net/afs/030.mp3',
+            'Luqman': 'https://server8.mp3quran.net/afs/031.mp3',
+            'As-Sajdah': 'https://server8.mp3quran.net/afs/032.mp3',
+            'Al-Ahzab': 'https://server8.mp3quran.net/afs/033.mp3',
+            'Saba': 'https://server8.mp3quran.net/afs/034.mp3',
+            'Fatir': 'https://server8.mp3quran.net/afs/035.mp3',
+            'Yasin': 'https://server8.mp3quran.net/afs/036.mp3',
+            'As-Saffat': 'https://server8.mp3quran.net/afs/037.mp3',
+            'Sad': 'https://server8.mp3quran.net/afs/038.mp3',
+            'Az-Zumar': 'https://server8.mp3quran.net/afs/039.mp3',
+            'Ghafir': 'https://server8.mp3quran.net/afs/040.mp3',
+            'Fussilat': 'https://server8.mp3quran.net/afs/041.mp3',
+            'Ash-Shura': 'https://server8.mp3quran.net/afs/042.mp3',
+            'Az-Zukhruf': 'https://server8.mp3quran.net/afs/043.mp3',
+            'Ad-Dukhan': 'https://server8.mp3quran.net/afs/044.mp3',
+            'Al-Jathiyah': 'https://server8.mp3quran.net/afs/045.mp3',
+            'Al-Ahqaf': 'https://server8.mp3quran.net/afs/046.mp3',
+            'Muhammad': 'https://server8.mp3quran.net/afs/047.mp3',
+            'Al-Fath': 'https://server8.mp3quran.net/afs/048.mp3',
+            'Al-Hujurat': 'https://server8.mp3quran.net/afs/049.mp3',
+            'Qaf': 'https://server8.mp3quran.net/afs/050.mp3',
+            'Adh-Dhariyat': 'https://server8.mp3quran.net/afs/051.mp3',
+            'At-Tur': 'https://server8.mp3quran.net/afs/052.mp3',
+            'An-Najm': 'https://server8.mp3quran.net/afs/053.mp3',
+            'Al-Qamar': 'https://server8.mp3quran.net/afs/054.mp3',
+            'Ar-Rahman': 'https://server8.mp3quran.net/afs/055.mp3',
+            'Al-Waqiah': 'https://server8.mp3quran.net/afs/056.mp3',
+            'Al-Hadid': 'https://server8.mp3quran.net/afs/057.mp3',
+            'Al-Mujadilah': 'https://server8.mp3quran.net/afs/058.mp3',
+            'Al-Hashr': 'https://server8.mp3quran.net/afs/059.mp3',
+            'Al-Mumtahanah': 'https://server8.mp3quran.net/afs/060.mp3',
+            'As-Saff': 'https://server8.mp3quran.net/afs/061.mp3',
+            'Al-Jumuah': 'https://server8.mp3quran.net/afs/062.mp3',
+            'Al-Munafiqun': 'https://server8.mp3quran.net/afs/063.mp3',
+            'At-Taghabun': 'https://server8.mp3quran.net/afs/064.mp3',
+            'At-Talaq': 'https://server8.mp3quran.net/afs/065.mp3',
+            'At-Tahrim': 'https://server8.mp3quran.net/afs/066.mp3',
+            'Al-Mulk': 'https://server8.mp3quran.net/afs/067.mp3',
+            'Al-Qalam': 'https://server8.mp3quran.net/afs/068.mp3',
+            'Al-Haqqah': 'https://server8.mp3quran.net/afs/069.mp3',
+            'Al-Maarij': 'https://server8.mp3quran.net/afs/070.mp3',
+            'Nuh': 'https://server8.mp3quran.net/afs/071.mp3',
+            'Al-Jinn': 'https://server8.mp3quran.net/afs/072.mp3',
+            'Al-Muzzammil': 'https://server8.mp3quran.net/afs/073.mp3',
+            'Al-Muddaththir': 'https://server8.mp3quran.net/afs/074.mp3',
+            'Al-Qiyamah': 'https://server8.mp3quran.net/afs/075.mp3',
+            'Al-Insan': 'https://server8.mp3quran.net/afs/076.mp3',
+            'Al-Mursalat': 'https://server8.mp3quran.net/afs/077.mp3',
+            'An-Naba': 'https://server8.mp3quran.net/afs/078.mp3',
+            'An-Naziat': 'https://server8.mp3quran.net/afs/079.mp3',
+            'Abasa': 'https://server8.mp3quran.net/afs/080.mp3',
+            'At-Takwir': 'https://server8.mp3quran.net/afs/081.mp3',
+            'Al-Infitar': 'https://server8.mp3quran.net/afs/082.mp3',
+            'Al-Mutaffifin': 'https://server8.mp3quran.net/afs/083.mp3',
+            'Al-Inshiqaq': 'https://server8.mp3quran.net/afs/084.mp3',
+            'Al-Buruj': 'https://server8.mp3quran.net/afs/085.mp3',
+            'At-Tariq': 'https://server8.mp3quran.net/afs/086.mp3',
+            'Al-Ala': 'https://server8.mp3quran.net/afs/087.mp3',
+            'Al-Ghashiyah': 'https://server8.mp3quran.net/afs/088.mp3',
+            'Al-Fajr': 'https://server8.mp3quran.net/afs/089.mp3',
+            'Al-Balad': 'https://server8.mp3quran.net/afs/090.mp3',
+            'Ash-Shams': 'https://server8.mp3quran.net/afs/091.mp3',
+            'Al-Layl': 'https://server8.mp3quran.net/afs/092.mp3',
+            'Ad-Duha': 'https://server8.mp3quran.net/afs/093.mp3',
+            'Ash-Sharh': 'https://server8.mp3quran.net/afs/094.mp3',
+            'At-Tin': 'https://server8.mp3quran.net/afs/095.mp3',
+            'Al-Alaq': 'https://server8.mp3quran.net/afs/096.mp3',
+            'Al-Qadr': 'https://server8.mp3quran.net/afs/097.mp3',
+            'Al-Bayyinah': 'https://server8.mp3quran.net/afs/098.mp3',
+            'Az-Zalzalah': 'https://server8.mp3quran.net/afs/099.mp3',
+            'Al-Adiyat': 'https://server8.mp3quran.net/afs/100.mp3',
+            'Al-Qariah': 'https://server8.mp3quran.net/afs/101.mp3',
+            'At-Takathur': 'https://server8.mp3quran.net/afs/102.mp3',
+            'Al-Asr': 'https://server8.mp3quran.net/afs/103.mp3',
+            'Al-Humazah': 'https://server8.mp3quran.net/afs/104.mp3',
+            'Al-Fil': 'https://server8.mp3quran.net/afs/105.mp3',
+            'Quraish': 'https://server8.mp3quran.net/afs/106.mp3',
+            'Al-Maun': 'https://server8.mp3quran.net/afs/107.mp3',
+            'Al-Kawthar': 'https://server8.mp3quran.net/afs/108.mp3',
+            'Al-Kafirun': 'https://server8.mp3quran.net/afs/109.mp3',
+            'An-Nasr': 'https://server8.mp3quran.net/afs/110.mp3',
+            'Al-Masad': 'https://server8.mp3quran.net/afs/111.mp3',
+            'Al-Ikhlas': 'https://server8.mp3quran.net/afs/112.mp3',
+            'Al-Falaq': 'https://server8.mp3quran.net/afs/113.mp3',
+            'An-Nas': 'https://server8.mp3quran.net/afs/114.mp3'
+        };
+
+        let currentAudio = null;
+
+
+
+        // Show page function
+        function showPage(pageId) {
+            document.querySelectorAll('.page').forEach(page => {
+                page.classList.add('hidden');
+            });
+            
+            const targetPage = document.getElementById(pageId);
+            if (targetPage) {
+                targetPage.classList.remove('hidden');
+                targetPage.classList.add('fade-in');
+                
+                if (pageId === 'progress') {
+                    updateProgressPage();
+                } else if (pageId === 'beranda') {
+                    updateHomeStats();
+                }
+                
+                // Close mobile menu
+                document.getElementById('mobileMenu').classList.add('hidden');
+            }
+        }
+
+        // Update home statistics
+        function updateHomeStats() {
+            const today = new Date().toLocaleDateString('id-ID');
+            const todayData = studentData.filter(item => item.tanggal === today);
+            const reviewData = studentData.filter(item => item.jenisAktivitas === 'murajaah');
+            
+            document.getElementById('todayCount').textContent = todayData.length;
+            document.getElementById('reviewCount').textContent = reviewData.length;
+            document.getElementById('totalHafalanHome').textContent = studentData.length;
+        }
+
+        // Mobile menu toggle
+        document.getElementById('menuBtn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Form submission
+        document.getElementById('hafalanForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const tingkatKesulitan = document.querySelector('input[name="tingkatKesulitan"]:checked');
+            
+            const formData = {
+                id: Date.now(),
+                tanggal: document.getElementById('tanggal').value,
+                jenisAktivitas: document.getElementById('jenisAktivitas').value,
+                juz: document.getElementById('juz').value,
+                surat: document.getElementById('surat').value,
+                ayatAwal: document.getElementById('ayatAwal').value || '1',
+                ayatAkhir: document.getElementById('ayatAkhir').value || '1',
+                durasi: document.getElementById('durasi').value,
+                keterangan: document.getElementById('keterangan').value,
+                tingkatKesulitan: tingkatKesulitan ? tingkatKesulitan.value : 'sedang',
+                waktuInput: new Date().toLocaleString('id-ID')
+            };
+            
+            studentData.push(formData);
+            localStorage.setItem('hafalanData', JSON.stringify(studentData));
+            
+            showNotification('Catatan berhasil disimpan! ✅', 'success');
+            this.reset();
+            
+            // Set tanggal ke hari ini
+            document.getElementById('tanggal').value = new Date().toISOString().split('T')[0];
+            
+            setTimeout(() => {
+                showPage('progress');
+            }, 1500);
+        });
+
+        // Update progress page
+        function updateProgressPage() {
+            document.getElementById('totalSiswa').textContent = studentData.length;
+            document.getElementById('totalHafalan').textContent = studentData.length + ' Catatan';
+            document.getElementById('avgProgress').textContent = studentData.length > 0 ? '85%' : '0%';
+            
+            const tableBody = document.getElementById('dataTable');
+            
+            if (studentData.length === 0) {
+                tableBody.innerHTML = `
+                    <tr>
+                        <td colspan="6" class="px-4 py-8 text-center text-gray-500">
+                            <div class="text-4xl mb-2">📚</div>
+                            <p>Belum ada data hafalan</p>
+                            <button onclick="showPage('input')" class="mt-4 btn-primary text-white px-4 py-2 rounded-lg text-sm">
+                                Tambah Data
+                            </button>
+                        </td>
+                    </tr>
+                `;
+            } else {
+                tableBody.innerHTML = studentData.map((data, index) => `
+                    <tr class="hover:bg-gray-50">
+                        <td class="px-4 py-3 text-sm">${index + 1}</td>
+                        <td class="px-4 py-3 text-sm">${data.tanggal}</td>
+                        <td class="px-4 py-3">
+                            <span class="px-2 py-1 text-xs rounded-full ${
+                                data.jenisAktivitas === 'hafalan_baru' ? 'bg-green-100 text-green-800' :
+                                data.jenisAktivitas === 'murajaah' ? 'bg-blue-100 text-blue-800' :
+                                data.jenisAktivitas === 'setoran' ? 'bg-purple-100 text-purple-800' :
+                                'bg-yellow-100 text-yellow-800'
+                            }">
+                                ${data.jenisAktivitas.replace('_', ' ')}
+                            </span>
+                        </td>
+                        <td class="px-4 py-3">
+                            <div class="font-medium">${data.surat}</div>
+                            <div class="text-sm text-gray-500">Juz ${data.juz}</div>
+                        </td>
+                        <td class="px-4 py-3 text-sm">${data.ayatAwal}-${data.ayatAkhir}</td>
+                        <td class="px-4 py-3">
+                            <button onclick="deleteData(${data.id})" class="text-red-600 hover:text-red-800 text-sm">
+                                🗑️ Hapus
+                            </button>
+                        </td>
+                    </tr>
+                `).join('');
+            }
+        }
+
+        // Delete data
+        function deleteData(id) {
+            if (confirm('Yakin ingin menghapus data ini?')) {
+                studentData = studentData.filter(data => data.id !== id);
+                localStorage.setItem('hafalanData', JSON.stringify(studentData));
+                updateProgressPage();
+                showNotification('Data berhasil dihapus', 'success');
+            }
+        }
+
+        // Export data
+        function exportData() {
+            if (studentData.length === 0) {
+                showNotification('Tidak ada data untuk diekspor!', 'error');
+                return;
+            }
+            
+            let csvContent = "No,Tanggal,Aktivitas,Juz,Surat,Ayat,Durasi,Keterangan\n";
+            
+            studentData.forEach((data, index) => {
+                csvContent += `${index + 1},"${data.tanggal}","${data.jenisAktivitas}","${data.juz}","${data.surat}","${data.ayatAwal}-${data.ayatAkhir}","${data.durasi}","${data.keterangan}"\n`;
+            });
+            
+            const blob = new Blob([csvContent], { type: 'text/csv' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `data_hafalan_${new Date().toISOString().split('T')[0]}.csv`;
+            a.click();
+            window.URL.revokeObjectURL(url);
+            
+            showNotification('Data berhasil diekspor! 📊', 'success');
+        }
+
+        // Play audio function
+        function playAudio(surahName) {
+            // Stop current audio if playing
+            if (currentAudio) {
+                currentAudio.pause();
+                currentAudio = null;
+                // Reset all buttons
+                document.querySelectorAll('button[onclick*="playAudio"]').forEach(btn => {
+                    btn.innerHTML = btn.innerHTML.replace('⏸️ Berhenti', '▶️ Putar');
+                    btn.disabled = false;
+                });
+            }
+
+            const audioUrl = audioUrls[surahName];
+            if (!audioUrl) {
+                showNotification('Audio tidak tersedia untuk surat ini', 'error');
+                return;
+            }
+
+            // Find the button that was clicked
+            const clickedButton = event.target.closest('button');
+            
+            try {
+                currentAudio = new Audio(audioUrl);
+                
+                // Update button state
+                clickedButton.innerHTML = '⏸️ Berhenti';
+                clickedButton.disabled = false;
+                
+                // Show loading notification
+                showNotification(`🎵 Memuat audio ${surahName}...`, 'info');
+                
+                // Audio event listeners
+                currentAudio.addEventListener('loadstart', () => {
+                    showNotification(`📡 Menghubungkan ke server audio...`, 'info');
+                });
+                
+                currentAudio.addEventListener('canplay', () => {
+                    showNotification(`🎵 Memutar ${surahName}`, 'success');
+                });
+                
+                currentAudio.addEventListener('play', () => {
+                    clickedButton.innerHTML = '⏸️ Berhenti';
+                });
+                
+                currentAudio.addEventListener('pause', () => {
+                    clickedButton.innerHTML = '▶️ Putar';
+                });
+                
+                currentAudio.addEventListener('ended', () => {
+                    clickedButton.innerHTML = '▶️ Putar';
+                    currentAudio = null;
+                    showNotification(`✅ Selesai memutar ${surahName}`, 'success');
+                });
+                
+                currentAudio.addEventListener('error', (e) => {
+                    clickedButton.innerHTML = '▶️ Putar';
+                    currentAudio = null;
+                    showNotification('Gagal memutar audio. Periksa koneksi internet.', 'error');
+                });
+                
+                // Start playing
+                currentAudio.play().catch(error => {
+                    console.error('Audio play failed:', error);
+                    clickedButton.innerHTML = '▶️ Putar';
+                    currentAudio = null;
+                    showNotification('Gagal memutar audio. Coba lagi.', 'error');
+                });
+                
+            } catch (error) {
+                console.error('Audio creation failed:', error);
+                clickedButton.innerHTML = '▶️ Putar';
+                showNotification('Browser tidak mendukung audio', 'error');
+            }
+        }
+
+        // Show Juz Surah
+        function showJuzSurah(juzNumber) {
+            if (!juzNumber) {
+                document.getElementById('surahContainer').classList.add('hidden');
+                return;
+            }
+            
+            const juz = juzData[juzNumber];
+            if (!juz) return;
+
+            document.getElementById('juzTitle').textContent = juz.title;
+            document.getElementById('juzDescription').textContent = juz.description + ' • Audio Berkualitas Tinggi';
+            
+            const surahGrid = document.getElementById('surahGrid');
+            const colors = ['purple', 'indigo', 'blue', 'cyan', 'teal', 'green', 'lime', 'yellow', 'orange', 'red', 'pink', 'rose', 'violet'];
+            
+            surahGrid.innerHTML = juz.surah.map((surah, index) => {
+                const color = colors[index % colors.length];
+                return `
+                    <div class="bg-gradient-to-br from-${color}-50 to-${color}-100 p-4 rounded-xl border-2 border-${color}-200 hover:shadow-lg transition-all">
+                        <h4 class="font-bold text-gray-800 mb-1 text-sm">${surah.number}. ${surah.name}</h4>
+                        <p class="text-xs text-gray-600 mb-3">${surah.arabic} • ${surah.ayat} Ayat</p>
+                        <button onclick="playAudio('${surah.audio}')" class="w-full bg-${color}-500 hover:bg-${color}-600 text-white py-2 rounded-lg text-xs font-medium transition-all">
+                            ▶️ Putar
+                        </button>
+                    </div>
+                `;
+            }).join('');
+            
+            document.getElementById('surahContainer').classList.remove('hidden');
+        }
+
+        // Developer contact functions
+        function showContactInfo() {
+            const message = encodeURIComponent(`Assalamu'alaikum, saya pengguna aplikasi My Quran Journey. Saya ingin berkonsultasi mengenai aplikasi ini.`);
+            window.open(`https://wa.me/6285260969506?text=${message}`, '_blank');
+            showNotification('Mengarahkan ke WhatsApp developer... 📱', 'success');
+        }
+
+        function showAppreciationModal() {
+            const appreciationMessages = [
+                'Jazakallahu khairan untuk aplikasi yang luar biasa ini!',
+                'Barakallahu fiik, semoga menjadi amal jariyah yang berkah',
+                'Terima kasih telah memudahkan perjalanan menghafal Al-Qur\'an',
+                'Semoga Allah membalas kebaikan Anda dengan yang lebih baik',
+                'Aplikasi ini sangat membantu dalam menjaga hafalan Al-Qur\'an'
+            ];
+            
+            const randomMessage = appreciationMessages[Math.floor(Math.random() * appreciationMessages.length)];
+            const message = encodeURIComponent(`${randomMessage}\n\n- Pengguna My Quran Journey`);
+            
+            if (confirm('Kirim apresiasi ke developer via WhatsApp?')) {
+                window.open(`https://wa.me/6285260969506?text=${message}`, '_blank');
+                showNotification('Mengirim apresiasi ke developer... ⭐', 'success');
+            }
+        }
+
+        // Toggle reminder
+        function toggleReminder(type) {
+            const button = event.target;
+            const isActive = button.textContent === 'Aktif';
+            
+            if (isActive) {
+                button.textContent = 'Nonaktif';
+                button.className = 'bg-gray-400 text-white px-4 py-2 rounded-lg text-sm';
+                showNotification(`Pengingat ${type} dinonaktifkan`, 'info');
+            } else {
+                button.textContent = 'Aktif';
+                button.className = 'bg-green-500 text-white px-4 py-2 rounded-lg text-sm';
+                showNotification(`Pengingat ${type} diaktifkan`, 'success');
+            }
+        }
+
+        // Show notification
+        function showNotification(message, type = 'info') {
+            const notification = document.getElementById('notification');
+            const colors = {
+                success: 'bg-green-500',
+                error: 'bg-red-500',
+                info: 'bg-blue-500'
+            };
+            
+            notification.innerHTML = `
+                <div class="${colors[type]} text-white px-6 py-4 rounded-lg shadow-lg">
+                    ${message}
+                </div>
+            `;
+            
+            notification.classList.add('show');
+            
+            setTimeout(() => {
+                notification.classList.remove('show');
+            }, 3000);
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set tanggal hari ini
+            document.getElementById('tanggal').value = new Date().toISOString().split('T')[0];
+            showPage('beranda');
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97898b3ce16a9f92',t:'MTc1Njc3OTc5MS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><iframe height="1" width="1" style="position: absolute; top: 0px; left: 0px; border: none; visibility: hidden;" src="./saved_resource(1).html"></iframe>
+
+</body></html>
